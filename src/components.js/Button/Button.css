@@ -1,0 +1,22 @@
+.button-primary {
+    color: rgb(255, 255, 255);
+    background-color: rgba(0, 0, 0, 0.897);
+    padding: 15px 25px;
+    border-radius: 20px;
+    border: none;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+.button-primary:hover{
+    transform: scale(1.1);
+}
+
+.button-secondary {
+    font-size: 16px;
+    font-weight: 550;
+    color: #000000;
+    background-color: transparent;
+}
+
+
