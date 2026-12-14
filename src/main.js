@@ -1,4 +1,4 @@
-import Header from './components.js/Header.js/header'
+import Header from './components.js/Header.js/Header.js'
 import Home from './components.js/Home/Home';
 import printImage from './FetchApi/printImage';
 import './style.css'
